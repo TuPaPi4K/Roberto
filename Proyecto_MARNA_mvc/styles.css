@@ -1,0 +1,1647 @@
+/* ===== VARIABLES DE COLOR PROFESIONAL ===== */
+:root {
+    --primary-color: #2563eb;
+    /* Azul profesional más moderno */
+    --secondary-color: #1e40af;
+    /* Azul más oscuro para hover */
+    --accent-color: #06b6d4;
+    /* Cyan tecnológico para detalles */
+    --dark-color: #1e293b;
+    /* Gris azulado oscuro para texto */
+    --light-color: #f8fafc;
+    /* Fondo claro profesional */
+    --card-color: #ffffff;
+    /* Blanco para tarjetas */
+}
+
+/* Estilos generales y reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: var(--dark-color);
+    background-color: var(--light-color);
+}
+
+/* Estilos del encabezado y navegación */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.85);
+    /* Semitransparente */
+    backdrop-filter: blur(12px);
+    /* Efecto borroso detrás */
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05);
+    /* Línea sutil en vez de sombra fuerte */
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+/* ===== ESTILOS PARA EL MENÚ MÓVIL ===== */
+.nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    color: var(--dark-color);
+}
+
+.nav-toggle-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--dark-color);
+    padding: 0.5rem 1rem;
+    margin: 0 0.5rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* Estilos del contenido principal */
+.main {
+    margin-top: 5%;
+}
+
+.section {
+    padding: 4rem 2rem;
+    min-height: 100vh;
+    justify-content: center;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+    color: var(--dark-color);
+}
+
+/* ===== CAMBIO 2: Hero content al lado de la imagen ===== */
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    color: white;
+    padding: 4rem 2rem;
+    min-height: 60vh;
+}
+
+.hero-text {
+    flex: 1;
+    max-width: 50%;
+}
+
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-bottom: 2rem;
+    /* Espacio antes de los enlaces */
+}
+
+.cta-button:hover {
+    background-color: var(--secondary-color);
+}
+
+/* ===== CAMBIO 4: Enlaces rápidos dentro del hero ===== */
+.enlaces-rapidos {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.enlaces-titulo {
+    font-size: 1.1rem;
+    color: white;
+    font-weight: 600;
+    opacity: 0.9;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.enlaces-links {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.enlace-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    opacity: 0.8;
+    transition: all 0.3s ease;
+    position: relative;
+    padding: 0.2rem 0;
+}
+
+.enlace-link:hover {
+    opacity: 1;
+    transform: translateY(-1px);
+}
+
+.enlace-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: white;
+    transition: width 0.3s ease;
+}
+
+.enlace-link:hover::after {
+    width: 100%;
+}
+
+.hero-image {
+    flex: 1;
+    max-width: 50%;
+    margin-top: 0;
+}
+
+.hero-image img {
+    max-width: 100%;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos de la sección de funcionamiento */
+.funcionamiento {
+    background-color: white;
+}
+
+.funcionamiento-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.diagrama {
+    flex: 1;
+    min-width: 300px;
+    margin-right: 2rem;
+}
+
+.diagrama-imagen img {
+    width: 100%;
+}
+
+.etapas-list {
+    flex: 1;
+    min-width: 300px;
+    list-style: none;
+}
+
+.etapa {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.etapa:hover {
+    transform: translateY(-5px);
+}
+
+.etapa h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+/* Estilos de la sección de Servicios */
+.servicios {
+    background-color: var(--light-color);
+}
+
+.servicios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 1rem;
+}
+
+.servicio-card {
+    background: white;
+    border-radius: 16px;
+    /* Bordes más redondeados */
+    padding: 2.5rem 2rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+}
+
+.servicio-card:hover {
+    transform: translateY(-8px);
+    /* Sube más suavemente */
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    border-color: var(--primary-color);
+}
+
+/* Decoración visual al hacer hover */
+.servicio-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.servicio-card:hover::after {
+    transform: scaleX(1);
+}
+
+.servicio-icon {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    display: inline-block;
+}
+
+/* Estilos de FAQ */
+.faq {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item-wrapper {
+    margin-bottom: 1rem;
+}
+
+.faq-item {
+    width: 100%;
+    background: white;
+    border: none;
+    text-align: left;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+.faq-item .q {
+    font-weight: bold;
+    color: var(--primary-color);
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.faq-item .a {
+    display: block;
+    color: #666;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .25s ease;
+    margin: 0;
+}
+
+.faq-item.open .a {
+    max-height: 400px;
+}
+
+/* Estilos de la sección del equipo */
+.equipo {
+    background-color: #f5f7fa;
+}
+
+.equipo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.miembro {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.miembro:hover {
+    transform: translateY(-10px);
+}
+
+.miembro img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.miembro-info {
+    padding: 1.5rem;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.miembro-rol {
+    color: var(--primary-color);
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+.miembro-bio {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Estilos de la sección de la empresa */
+.empresa-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+}
+
+.mision-vision {
+    padding: 2rem;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contacto-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contacto-form label {
+    font-weight: bold;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+/* Estilos para el ícono de LinkedIn */
+.linkedin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.linkedin-icon {
+    width: 20px;
+    height: 20px;
+    fill: #0077b5;
+    transition: transform 0.3s;
+}
+
+.linkedin-icon:hover {
+    transform: scale(1.2);
+}
+
+.linkedin a {
+    text-decoration: none;
+    color: #0077b5;
+    font-size: 0.9rem;
+}
+
+.linkedin a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem 1rem;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+
+    .hero-image {
+        max-width: 100%;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .enlaces-rapidos {
+        flex-direction: column;
+        gap: 0.8rem;
+        text-align: center;
+    }
+
+    .enlaces-links {
+        gap: 1rem;
+    }
+
+    .enlace-link {
+        font-size: 0.95rem;
+    }
+}
+
+/* ===== BOTONES DEL MENÚ (Navbar) ===== */
+.auth-actions {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.auth-button {
+    background: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    /* Para cuando es un enlace <a> */
+    display: inline-block;
+}
+
+.auth-button:hover {
+    background-color: var(--primary-color);
+    color: white;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+    transform: translateY(-1px);
+}
+
+/* Estilo especial para el botón de Panel Admin (si quieres que destaque) */
+a.auth-button[href*="admin"] {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+a.auth-button[href*="admin"]:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+/* ===== ESTILOS DEL MODAL DE AUTENTICACIÓN (MEJORADO) ===== */
+.auth-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(15, 23, 42, 0.6);
+    /* Fondo oscuro azulado */
+    backdrop-filter: blur(8px);
+    /* Efecto borroso moderno */
+    z-index: 2000;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.auth-modal[aria-hidden="false"] {
+    display: flex;
+    opacity: 1;
+}
+
+.auth-panel {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 16px;
+    padding: 2.5rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    position: relative;
+    transform: translateY(20px);
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.auth-modal[aria-hidden="false"] .auth-panel {
+    transform: translateY(0);
+}
+
+.auth-close {
+    position: absolute;
+    right: 1.5rem;
+    top: 1.5rem;
+    border: none;
+    background: none;
+    font-size: 1.5rem;
+    color: #94a3b8;
+    cursor: pointer;
+    transition: color 0.2s;
+    line-height: 1;
+}
+
+.auth-close:hover {
+    color: #475569;
+}
+
+.auth-form h2 {
+    text-align: center;
+    color: var(--dark-color);
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #475569;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    border: 2px solid #e2e8f0;
+    font-size: 1rem;
+    transition: all 0.2s;
+    outline: none;
+    color: #1e293b;
+}
+
+.form-group input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.form-actions .cta-button {
+    width: 100%;
+    padding: 0.85rem;
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 0;
+    /* Reseteamos margen */
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
+}
+
+.form-actions .cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.3);
+}
+
+.link-button {
+    text-align: center;
+    background: none;
+    border: none;
+    color: #64748b;
+    font-size: 0.9rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.link-button:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+.auth-message {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    padding: 0.5rem;
+}
+
+.auth-message:not(:empty) {
+    background-color: #fef2f2;
+    color: #ef4444;
+    border: 1px solid #fee2e2;
+}
+
+.auth-message.success {
+    background-color: #f0fdf4;
+    color: #16a34a;
+    border-color: #dcfce7;
+}
+
+.hidden {
+    display: none;
+}
+
+/* ===== ESTILOS PARA LA TABLA DE REGISTROS EN DASHBOARD ===== */
+.records-section {
+    background: white;
+    padding: 1.25rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(2, 6, 23, 0.06);
+    margin-top: 2rem;
+}
+
+.records-form {
+    display: grid;
+    gap: .5rem;
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+}
+
+.records-form .full {
+    grid-column: 1 / -1;
+}
+
+.records-form input,
+.records-form textarea {
+    padding: .6rem;
+    border-radius: 6px;
+    border: 1px solid #e6e9ee;
+}
+
+.records-form button {
+    padding: .6rem 1rem;
+    border-radius: 8px;
+    border: none;
+    background: var(--primary-color);
+    color: white;
+    cursor: pointer;
+}
+
+.records-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.records-table th,
+.records-table td {
+    padding: .75rem .6rem;
+    border-bottom: 1px solid #f1f5f9;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.records-table thead th {
+    background: #fbfdff;
+    color: var(--dark-color);
+    font-weight: 700;
+}
+
+.records-table tbody tr.read {
+    background: #f8fffb;
+    color: #064e3b;
+}
+
+.badge {
+    font-size: .85rem;
+    padding: .25rem .45rem;
+    border-radius: 999px;
+    display: inline-block;
+}
+
+.badge.read {
+    background: #bbf7d0;
+    color: #065f46;
+}
+
+.badge.pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.action-btn {
+    padding: .4rem .6rem;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+    background: white;
+    cursor: pointer;
+}
+
+.action-btn.toggle {
+    background: linear-gradient(90deg, var(--accent-color), var(--primary-color));
+    color: white;
+    border: none;
+}
+
+.action-btn.delete {
+    background: #fff1f2;
+    color: #9f1239;
+    border: 1px solid #fee2e2;
+}
+
+@media (max-width: 720px) {
+    .records-form {
+        grid-template-columns: 1fr;
+    }
+
+    .records-table {
+        font-size: .9rem;
+    }
+}
+
+/* Estilos para modal de vista previa (preview) */
+.preview-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 2000;
+}
+
+.preview-modal[aria-hidden="false"] {
+    display: flex;
+}
+
+.preview-content {
+    width: 95%;
+    max-width: 1100px;
+    height: 90%;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 20px 40px rgba(2, 6, 23, 0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+.preview-frame {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+.preview-close {
+    position: absolute;
+    right: .5rem;
+    top: .25rem;
+    border: none;
+    background: none;
+    font-size: 1.75rem;
+    cursor: pointer;
+    z-index: 2100;
+}
+
+.sr-only {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ===== CHAT BUBBLE & WINDOW ===== */
+.chat-bubble {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background-color: var(--primary-color);
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, background-color 0.3s;
+    z-index: 1500;
+}
+
+.chat-bubble:hover {
+    transform: scale(1.1);
+    background-color: var(--secondary-color);
+}
+
+.chat-window {
+    position: fixed;
+    bottom: 6rem;
+    right: 2rem;
+    width: 350px;
+    height: 450px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    z-index: 1500;
+    overflow: hidden;
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+.chat-window.hidden {
+    display: none;
+}
+
+.chat-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-header h3 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.chat-close {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.chat-body {
+    flex: 1;
+    padding: 1rem;
+    overflow-y: auto;
+    background-color: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.chat-message {
+    padding: 0.8rem;
+    border-radius: 8px;
+    max-width: 80%;
+    font-size: 0.95rem;
+}
+
+.chat-message.bot {
+    background-color: #e2e8f0;
+    color: var(--dark-color);
+    align-self: flex-start;
+}
+
+.chat-message.user {
+    background-color: var(--primary-color);
+    color: white;
+    align-self: flex-end;
+}
+
+.chat-input-area {
+    padding: 1rem;
+    border-top: 1px solid #eee;
+    display: flex;
+    gap: 0.5rem;
+    background-color: white;
+}
+
+.chat-input-area input {
+    flex: 1;
+    padding: 0.6rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+}
+
+.chat-input-area button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+.action-btn.delete {
+    background: #fff1f2;
+    color: #9f1239;
+    border: 1px solid #fee2e2;
+}
+
+@media (max-width: 720px) {
+    .records-form {
+        grid-template-columns: 1fr;
+    }
+
+    .records-table {
+        font-size: .9rem;
+    }
+}
+
+/* Estilos para modal de vista previa (preview) */
+.preview-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 2000;
+}
+
+.preview-modal[aria-hidden="false"] {
+    display: flex;
+}
+
+.preview-content {
+    width: 95%;
+    max-width: 1100px;
+    height: 90%;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 20px 40px rgba(2, 6, 23, 0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+.preview-frame {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+.preview-close {
+    position: absolute;
+    right: .5rem;
+    top: .25rem;
+    border: none;
+    background: none;
+    font-size: 1.75rem;
+    cursor: pointer;
+    z-index: 2100;
+}
+
+.sr-only {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ===== CHAT BUBBLE & WINDOW ===== */
+.chat-bubble {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background-color: var(--primary-color);
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, background-color 0.3s;
+    z-index: 1500;
+}
+
+.chat-bubble:hover {
+    transform: scale(1.1);
+    background-color: var(--secondary-color);
+}
+
+.chat-window {
+    position: fixed;
+    bottom: 6rem;
+    right: 2rem;
+    width: 350px;
+    height: 450px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    z-index: 1500;
+    overflow: hidden;
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+.chat-window.hidden {
+    display: none;
+}
+
+.chat-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-header h3 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.chat-close {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.chat-body {
+    flex: 1;
+    padding: 1rem;
+    overflow-y: auto;
+    background-color: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.chat-message {
+    padding: 0.8rem;
+    border-radius: 8px;
+    max-width: 80%;
+    font-size: 0.95rem;
+}
+
+.chat-message.bot {
+    background-color: #e2e8f0;
+    color: var(--dark-color);
+    align-self: flex-start;
+}
+
+.chat-message.user {
+    background-color: var(--primary-color);
+    color: white;
+    align-self: flex-end;
+}
+
+.chat-input-area {
+    padding: 1rem;
+    border-top: 1px solid #eee;
+    display: flex;
+    gap: 0.5rem;
+    background-color: white;
+}
+
+.chat-input-area input {
+    flex: 1;
+    padding: 0.6rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+}
+
+.chat-input-area button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.chat-input-area button:hover {
+    background-color: var(--secondary-color);
+}
+
+@media (max-width: 480px) {
+    .chat-window {
+        width: 90%;
+        right: 5%;
+        bottom: 5rem;
+    }
+}
+
+/* ===== FRONTEND EDITOR STYLES ===== */
+.editor-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+}
+
+.editor-modal.hidden {
+    display: none;
+}
+
+.editor-content {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 2rem;
+    border-radius: 8px;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.editor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 1rem;
+}
+
+.editor-header h3 {
+    margin: 0;
+    color: var(--primary-color);
+}
+
+#editor-close {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.editor-fields .form-group {
+    margin-bottom: 1rem;
+}
+
+.editor-fields label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.editor-fields input[type="text"],
+.editor-fields textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.delete-button {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+    padding: 0.8rem;
+    width: 100%;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.delete-button:hover {
+    background: #fecaca;
+}
+
+#editor-message {
+    margin-top: 1rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+#editor-message.success {
+    color: green;
+}
+
+#editor-message.error {
+    color: red;
+}
+
+/* Edit Buttons on Page */
+.fe-edit-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 100;
+    opacity: 0.8;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.fe-edit-btn:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.fe-add-btn {
+    display: inline-block;
+    background: #10b981;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 1rem auto;
+    cursor: pointer;
+    border: none;
+}
+
+/* Container relative positioning for edit buttons */
+.servicio-card,
+.miembro,
+.faq-item,
+.chat-message {
+    padding: 0.8rem;
+    border-radius: 8px;
+    max-width: 80%;
+    font-size: 0.95rem;
+}
+
+.chat-message.bot {
+    background-color: #e2e8f0;
+    color: var(--dark-color);
+    align-self: flex-start;
+}
+
+.chat-message.user {
+    background-color: var(--primary-color);
+    color: white;
+    align-self: flex-end;
+}
+
+.chat-input-area {
+    padding: 1rem;
+    border-top: 1px solid #eee;
+    display: flex;
+    gap: 0.5rem;
+    background-color: white;
+}
+
+.chat-input-area input {
+    flex: 1;
+    padding: 0.6rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+}
+
+.chat-input-area button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.chat-input-area button:hover {
+    background-color: var(--secondary-color);
+}
+
+@media (max-width: 480px) {
+    .chat-window {
+        width: 90%;
+        right: 5%;
+        bottom: 5rem;
+    }
+}
+
+/* ===== FRONTEND EDITOR STYLES ===== */
+.editor-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+}
+
+.editor-modal.hidden {
+    display: none;
+}
+
+.editor-content {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 2rem;
+    border-radius: 8px;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.editor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 1rem;
+}
+
+.editor-header h3 {
+    margin: 0;
+    color: var(--primary-color);
+}
+
+#editor-close {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.editor-fields .form-group {
+    margin-bottom: 1rem;
+}
+
+.editor-fields label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.editor-fields input[type="text"],
+.editor-fields textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.delete-button {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+    padding: 0.8rem;
+    width: 100%;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.delete-button:hover {
+    background: #fecaca;
+}
+
+#editor-message {
+    margin-top: 1rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+#editor-message.success {
+    color: green;
+}
+
+#editor-message.error {
+    color: red;
+}
+
+/* Edit Buttons on Page */
+.fe-edit-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 100;
+    opacity: 0.8;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.fe-edit-btn:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.fe-add-btn {
+    display: inline-block;
+    background: #10b981;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 1rem auto;
+    cursor: pointer;
+    border: none;
+}
+
+/* Container relative positioning for edit buttons */
+.servicio-card,
+.miembro,
+.faq-item,
+.hero-text,
+.mision-vision {
+    position: relative;
+}
+
+.editable-section-border {
+    border: 2px dashed #cbd5e1;
+    padding: 1rem;
+    border-radius: 8px;
+    position: relative;
+}
+
+/* Click-to-show edit button styles */
+.editable-wrapper {
+    position: relative;
+    display: inline-block;
+    /* Or block depending on content, but inline-block fits tight */
+    width: 100%;
+    /* Ensure it takes full width for block elements like H1/P */
+    cursor: pointer;
+    transition: background-color 0.2s;
+    border-radius: 4px;
+}
+
+.editable-wrapper:hover {
+    background-color: rgba(0, 0, 0, 0.02);
+    /* Subtle hint */
+}
+
+.hidden-pencil {
+    display: none;
+    /* Position will be handled inline or by parent context, 
+       but usually absolute relative to wrapper */
+    z-index: 10;
+}
+
+.editable-wrapper.active .hidden-pencil {
+    display: flex;
+    animation: fadeIn 0.2s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.hero-image img {
+    animation: float 6s ease-in-out infinite;
+    /* Mantenemos tus estilos previos */
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    /* Sombra más suave y difusa */
+}
+
+/* ===== EDICION CLICK-TO-EDIT (Admin) ===== */
+/* Ocultar todos los botones de edicion (lapices) */
+.fe-edit-btn {
+    display: none !important;
+}
+
+/* Hacer que los elementos editables sean clickeables para admins */
+.editable-wrapper {
+    position: relative;
+}
+
+/* Anadir cursor pointer a elementos editables cuando hay admin */
+body[data-admin="true"] .editable-wrapper h1,
+body[data-admin="true"] .editable-wrapper h2,
+body[data-admin="true"] .editable-wrapper h3,
+body[data-admin="true"] .editable-wrapper p,
+body[data-admin="true"] .editable-wrapper img,
+body[data-admin="true"] .editable-wrapper .service-card,
+body[data-admin="true"] .editable-wrapper .faq-item,
+body[data-admin="true"] .editable-wrapper .team-member {
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+body[data-admin="true"] .editable-wrapper h1:hover,
+body[data-admin="true"] .editable-wrapper h2:hover,
+body[data-admin="true"] .editable-wrapper h3:hover,
+body[data-admin="true"] .editable-wrapper p:hover,
+body[data-admin="true"] .editable-wrapper img:hover,
+body[data-admin="true"] .editable-wrapper .service-card:hover,
+body[data-admin="true"] .editable-wrapper .faq-item:hover,
+body[data-admin="true"] .editable-wrapper .team-member:hover {
+    opacity: 0.8;
+}
